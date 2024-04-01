@@ -1,0 +1,93 @@
+print("let's learn python")
+
+
+value=10
+format = '我今年%d岁'
+print(format % value)
+
+
+# 永%格式化转换
+name='张倩'
+age=17
+address='北京市'
+print('--------------------------')
+print("姓名; %s" % name)
+print("年龄： %d\n家庭住址 ： %s" % (age,address))
+print('---------------------------')
+
+
+
+name='张倩'
+string="姓名:{}"
+print(string.format(name))
+
+name='张倩'
+age=12
+string="姓名:{}\n 年龄：{}"
+print(string.format(name,age))
+
+
+
+points=12
+total=22
+print('所占百分比：{:.2%}'.format(points/total))
+
+
+
+word='t'
+string='python'
+result=string.find(word)
+print(result)
+
+
+
+string='hiuoyhiokgiuh huiy hgu  are  is de ji'
+a=string.replace("are","iddfghuy")
+print(a)
+
+a='jikdioehhbijsljhosfgiiefghocd'
+print(a.split('i',2))
+print(a.split('osfg'))
+print(a.split('o',3))
+'''切片从哪里开始切，切几次'''
+
+start='hellow'
+end='jionbdf'
+# print(start+end)
+
+a='   i am a big pig         '
+b=a.strip()
+c=a.lstrip()
+m=a.rstrip()
+print(b)
+print(c)
+print(m)
+'''strip 删除头部和尾部的空格
+lstrip  删除字符串头部的空格
+rstrip 删除字符串尾部的空格'''
+
+a='dear lise AAIIk'
+upper=a.upper()
+lower=a.lower()
+cap=a.capitalize()
+title=a.title()
+print(upper)
+print(lower)
+print(cap)
+# print(title)
+''' upper 将字符串中的字母全部转化为大写字母
+lower 将字符串中的字母全部转化为小写
+cap 将字符串中的首字母全部转化为大写
+title 每个单词的首字母变为大写字母'''
+
+a='djiidnfnn '
+b=a.center(20,'-')
+c=a.ljust(20,'*')
+m=a.rjust(20,'!')
+print(b)
+print(c)
+print(m)
+''' center  的意思是居中对齐 缺的用 - 补齐
+ljust 左对齐，缺的用*补齐
+rjust 右对齐 缺的用感叹号补齐'''
+

@@ -108,7 +108,7 @@ while True:
             print('通讯录无信息')
         for i in person_info:
             for title,info in i.items():
-                print(title+':'+info)
+                print(title+':'+str(info))
     elif fun_num=='3':
         if len(person_info)!=0:
             del_name= input('请输入要删除的联系人姓名：')

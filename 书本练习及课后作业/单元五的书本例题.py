@@ -18,19 +18,19 @@ for i in a:
     print(i,end='')
 
 a=[1,2,3,4]
-print(1 in a)    
+print(1 in a)
 '''判断正误'''
 
 
 a=[1,2,3,4,5]
 a.append(999)
-print(a)   
+print(a)
 '''append为添加'''
 
 a=['a','b','c']
 b=[1,2,3]
 a.extend(b)
-print(a)    
+print(a)
 '''将两个列表联合起立'''
 
 names=['lisa','samu','tomy']

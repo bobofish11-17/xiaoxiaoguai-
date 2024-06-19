@@ -118,14 +118,14 @@
 # test()
 '''局部变量'''
 
-def func(num):
-    if num==1:
-        return 1
-    else:
-        return num*func(num-1)
-num=int(input('请输入一个整数'))
-result=func(num)
-print(f'{num}!=%d' %result)
+# def func(num):
+#     if num==1:
+#         return 1
+#     else:
+#         return num*func(num-1)
+# num=int(input('请输入一个整数'))
+# result=func(num)
+# print(f'{num}!=%d' %result)
 '''求阶乘'''
 
 

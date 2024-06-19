@@ -27,9 +27,9 @@ class Player(pygame.sprite.Sprite):
         self.rect.center = (WIDTH / 2, HEIGHT / 2)
 
     def update(self):
-        self.rect.x += 5
-        if self.rect.left > WIDTH:
-            self.rect.right = 0
+        self.rect.y +=10
+        if self.rect.left >= WIDTH:
+            self.rect.right = 3
 
 pygame.init()
 pygame.mixer.init()

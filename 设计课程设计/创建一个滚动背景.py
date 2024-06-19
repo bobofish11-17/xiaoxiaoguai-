@@ -9,7 +9,7 @@ screen = pygame.display.set_mode((screen_width, screen_height))
 pygame.display.set_caption("滚动背景教程")
 
 # 加载背景图像
-background_img = pygame.image.load("background.jpg")
+background_img = pygame.image.load("D:\python文件\仓库地址/bobo-fish\图片/tupain(1).jpg")
 
 # 滚动背景
 scroll_x = 0
@@ -39,7 +39,7 @@ while True:
     pygame.display.update()
 
 # 添加游戏对象
-player_img = pygame.image.load("player.png")
+player_img = pygame.image.load("D:\python文件\仓库地址/bobo-fish\图片/tupain(1).jpg")
 player_x = 400
 player_y = 300
 

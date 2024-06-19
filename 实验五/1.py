@@ -1,5 +1,5 @@
 import jieba
-txt=open(r"西游记.txt","rb").read()
+txt=open(r"D:\西游记.txt","rb").read()
 excludes={"一个","哪里","怎么","我们","不知","两个","只见","不是","不敢","如何"}
 words=jieba.lcut(txt)
 counts={}

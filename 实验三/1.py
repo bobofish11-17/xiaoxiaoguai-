@@ -5,7 +5,7 @@ def m(weight,height):
     elif 18.5<m<=25:
         print('正常')
     elif 25<m<=28:
-        print('过轻')
+        print('过重')
     elif 28<m<=32:
         print('肥胖')
     elif m>32:
